@@ -1,0 +1,74 @@
+<section class="portal-subhero portal-subhero-light">
+  <div class="container-xxl">
+    <p class="portal-kicker">Research & Innovation</p>
+    <h1>Editorial research storytelling with institutional depth.</h1>
+    <p class="portal-body-copy">
+      Labs, grants, and public research narratives are rendered as real sections with structured content.
+    </p>
+  </div>
+</section>
+
+<section class="portal-section portal-section-surface">
+  <div class="container-xxl">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="portal-research-board">
+          <div class="portal-research-board__header">
+            <span>Research Signal</span>
+            <strong>Priority Clusters</strong>
+          </div>
+          <div class="portal-research-board__list">
+            <article>
+              <span>01</span>
+              <div>
+                <strong>Autonomous health systems</strong>
+                <small>Clinical decision support and ethical robotics.</small>
+              </div>
+            </article>
+            <article>
+              <span>02</span>
+              <div>
+                <strong>Quantum compute infrastructure</strong>
+                <small>Distributed simulation and resilient hardware tooling.</small>
+              </div>
+            </article>
+            <article>
+              <span>03</span>
+              <div>
+                <strong>Civic data and governance</strong>
+                <small>Policy modeling for cities, mobility, and public services.</small>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-4">
+          <div class="col-md-4" *ngFor="let story of stories; index as i" [attr.data-aos-delay]="i * 70" data-aos="fade-up">
+            <article class="portal-story-card h-100">
+              <span>{{ story.type }}</span>
+              <h3>{{ story.title }}</h3>
+              <p>{{ story.description }}</p>
+              <strong class="portal-story-card__impact">{{ story.impact }}</strong>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="portal-curriculum-board portal-curriculum-board--research" data-aos="fade-up">
+      <div>
+        <span>Annual output</span>
+        <strong>320 papers and public briefs</strong>
+      </div>
+      <div>
+        <span>Industry interface</span>
+        <strong>19 funded translational partnerships</strong>
+      </div>
+      <div>
+        <span>Student participation</span>
+        <strong>71% of undergraduates join research teams</strong>
+      </div>
+    </div>
+  </div>
+</section>

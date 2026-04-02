@@ -1,0 +1,168 @@
+<section class="portal-hero">
+  <div class="container-xxl">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7" data-aos="fade-up">
+        <p class="portal-kicker">Admissions & Portal // 2026</p>
+        <h1 class="portal-display">The Blueprint of Intellectual Power.</h1>
+        <p class="portal-lead">
+          A fully coded university website with real layout, content structure, and reusable Angular sections instead
+          of Figma preview images.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn portal-btn portal-btn-accent" routerLink="/programs">Explore Programs</a>
+          <a class="btn portal-btn portal-btn-ghost" routerLink="/community">Campus Life</a>
+        </div>
+      </div>
+
+      <div class="col-lg-5" data-aos="fade-left">
+        <div class="portal-hero-card portal-hero-dashboard">
+          <div class="portal-grid-orbit">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="portal-hero-dashboard__panel">
+            <p>Campus Intelligence</p>
+            <strong>24 live labs</strong>
+            <small>Engineering, design, policy, and civic systems running in one portal.</small>
+          </div>
+          <div class="portal-hero-dashboard__stats">
+            <article>
+              <span>Applications</span>
+              <strong>12,480</strong>
+            </article>
+            <article>
+              <span>Scholarships</span>
+              <strong>410</strong>
+            </article>
+          </div>
+          <div class="portal-hero-dashboard__timeline">
+            <div>
+              <span>Now</span>
+              <strong>Portfolio reviews</strong>
+            </div>
+            <div>
+              <span>Next</span>
+              <strong>Research interviews</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portal-section portal-section-surface" data-aos="fade-up">
+  <div class="container-xxl">
+    <div class="row g-4">
+      <div class="col-md-6 col-xl-3" *ngFor="let stat of stats">
+        <article class="portal-stat-card h-100">
+          <div class="portal-stat-card__value">{{ stat.value }}</div>
+          <h3>{{ stat.label }}</h3>
+          <p>{{ stat.detail }}</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portal-section portal-section-muted">
+  <div class="container-xxl">
+    <div class="portal-section-heading" data-aos="fade-up">
+      <p class="portal-kicker">Featured Programs</p>
+      <h2>Discover Your Path</h2>
+      <p>Browse major programs, research tracks, and interdisciplinary pathways through a cleaner Angular page architecture.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-4" *ngFor="let program of programs; index as i" [attr.data-aos-delay]="i * 80" data-aos="fade-up">
+        <article class="portal-program-card h-100">
+          <div class="portal-program-card__visual" [ngClass]="'portal-program-card__visual--' + program.tone">
+            <span>{{ program.category }}</span>
+            <strong>{{ program.meta }}</strong>
+          </div>
+          <div class="portal-program-card__body">
+            <span class="portal-chip">{{ program.category }}</span>
+            <h3>{{ program.title }}</h3>
+            <p>{{ program.description }}</p>
+            <ul class="portal-bullet-list">
+              <li *ngFor="let highlight of program.highlights">{{ highlight }}</li>
+            </ul>
+            <div class="portal-program-card__meta">{{ program.meta }}</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portal-section portal-section-surface">
+  <div class="container-xxl">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5" data-aos="fade-right">
+        <p class="portal-kicker">Research Highlights</p>
+        <h2 class="mb-4">Editorial storytelling for labs, grants, and institutional news.</h2>
+        <p class="portal-body-copy">
+          Modular sections let the homepage surface research, admissions, and campus activity without collapsing into one oversized root component.
+        </p>
+        <div class="portal-research-panel">
+          <div>
+            <span>Live Research Index</span>
+            <strong>148 active projects</strong>
+          </div>
+          <div>
+            <span>External Funding</span>
+            <strong>$62M</strong>
+          </div>
+          <div>
+            <span>Cross-school teams</span>
+            <strong>31</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="row g-4">
+          <div class="col-md-4" *ngFor="let story of stories; index as i" [attr.data-aos-delay]="i * 70" data-aos="fade-up">
+            <article class="portal-story-card h-100">
+              <span>{{ story.type }}</span>
+              <h3>{{ story.title }}</h3>
+              <p>{{ story.description }}</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portal-section portal-section-muted">
+  <div class="container-xxl">
+    <div class="portal-section-heading" data-aos="fade-up">
+      <p class="portal-kicker">Community Snapshot</p>
+      <h2>The institution feels active, connected, and lived in.</h2>
+      <p>Community, alumni, and innovation modules keep the homepage broad while routed detail pages handle depth.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-4" *ngFor="let item of communityHighlights; index as i" [attr.data-aos-delay]="i * 70" data-aos="fade-up">
+        <article class="portal-community-card h-100">
+          <strong>{{ item.metric }}</strong>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+          <ul class="portal-bullet-list">
+            <li *ngFor="let highlight of item.highlights">{{ highlight }}</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <div class="portal-home-cta" data-aos="fade-up">
+      <div>
+        <p class="portal-kicker">Code-First Experience</p>
+        <h3>Every major section is now rendered as Angular markup and SCSS.</h3>
+      </div>
+      <a class="btn portal-btn portal-btn-primary" routerLink="/admissions">Start Application</a>
+    </div>
+  </div>
+</section>

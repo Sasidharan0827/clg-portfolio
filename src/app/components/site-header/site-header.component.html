@@ -1,0 +1,57 @@
+<header class="portal-header">
+  <div class="portal-utility-bar">
+    <div class="container-xxl portal-utility-bar__inner">
+      <div class="portal-utility-bar__group">
+        <span>Established 1924</span>
+        <span>Urban Research Campus</span>
+      </div>
+      <div class="portal-utility-bar__group portal-utility-bar__group--end">
+        <a class="portal-utility-link" href="tel:+18007246527">+1 (800) SCHOLAR</a>
+        <a class="portal-utility-link" routerLink="/admissions">Admissions Open</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg portal-navbar fixed-top">
+    <div class="container-xxl">
+      <a class="navbar-brand portal-brand" routerLink="/">
+        <span>Scholarly Architect</span>
+        <small>Institutional Portal</small>
+      </a>
+      <button
+        aria-controls="portalNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+        class="navbar-toggler"
+        data-bs-target="#portalNav"
+        data-bs-toggle="collapse"
+        type="button"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="portalNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+          <li class="nav-item" *ngFor="let item of navItems">
+            <a
+              class="nav-link"
+              routerLinkActive="active"
+              [routerLink]="item.route"
+              [routerLinkActiveOptions]="{ exact: item.route === '/' }"
+            >
+              {{ item.label }}
+            </a>
+          </li>
+        </ul>
+
+        <div class="portal-navbar__actions">
+          <div class="portal-search-chip">
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <span>Search campus</span>
+          </div>
+          <a class="btn portal-btn portal-btn-primary" routerLink="/admissions">Apply Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

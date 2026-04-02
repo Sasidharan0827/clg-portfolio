@@ -1,0 +1,62 @@
+<section class="portal-subhero portal-subhero-dark">
+  <div class="container-xxl">
+    <p class="portal-kicker portal-kicker-light">Faculty & Units</p>
+    <h1>Built for schools, labs, and interdisciplinary faculty networks.</h1>
+    <p class="portal-body-copy portal-body-copy-light">
+      Faculty, units, and teaching clusters are now represented as coded profile modules with real metadata.
+    </p>
+  </div>
+</section>
+
+<section class="portal-section portal-section-primary">
+  <div class="container-xxl">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6" data-aos="fade-up">
+        <div class="portal-faculty-overview">
+          <div>
+            <span>Schools</span>
+            <strong>12</strong>
+          </div>
+          <div>
+            <span>Faculty Fellows</span>
+            <strong>340</strong>
+          </div>
+          <div>
+            <span>Joint Appointments</span>
+            <strong>58</strong>
+          </div>
+          <div>
+            <span>Open Studios</span>
+            <strong>Every Friday</strong>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="portal-faculty-list">
+          <article class="portal-faculty-card" *ngFor="let member of faculty" data-aos="fade-left">
+            <div class="portal-faculty-card__identity">
+              <div class="portal-faculty-card__avatar">{{ member.name.charAt(0) }}</div>
+              <div>
+                <small>{{ member.division }}</small>
+                <h3>{{ member.name }}</h3>
+                <p>{{ member.role }}</p>
+              </div>
+            </div>
+            <div class="portal-faculty-card__meta">
+              <strong>{{ member.area }}</strong>
+              <span>{{ member.division }}</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="portal-home-cta portal-home-cta-dark" data-aos="fade-up">
+      <div>
+        <p class="portal-kicker portal-kicker-light">Academic Leadership</p>
+        <h3>Unit pages can be expanded next from the same coded component system.</h3>
+      </div>
+      <a class="btn portal-btn portal-btn-accent" routerLink="/research">View Research</a>
+    </div>
+  </div>
+</section>

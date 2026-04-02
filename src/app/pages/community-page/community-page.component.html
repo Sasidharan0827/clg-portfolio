@@ -1,0 +1,44 @@
+<section class="portal-subhero portal-subhero-light">
+  <div class="container-xxl">
+    <p class="portal-kicker">Community & Alumni</p>
+    <h1>Campus life, alumni reach, and institutional belonging.</h1>
+    <p class="portal-body-copy">
+      Student culture, alumni reach, and event rhythms are now delivered as coded content sections.
+    </p>
+  </div>
+</section>
+
+<section class="portal-section portal-section-muted">
+  <div class="container-xxl">
+    <div class="row g-4">
+      <div class="col-lg-4" *ngFor="let item of communityHighlights; index as i" [attr.data-aos-delay]="i * 70" data-aos="fade-up">
+        <article class="portal-community-card h-100">
+          <strong>{{ item.metric }}</strong>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+          <ul class="portal-bullet-list">
+            <li *ngFor="let highlight of item.highlights">{{ highlight }}</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <div class="portal-community-mosaic mt-5" data-aos="zoom-in">
+      <article>
+        <span>Tonight</span>
+        <strong>Open studio review</strong>
+        <p>Design, robotics, and public systems teams present live work across three schools.</p>
+      </article>
+      <article>
+        <span>Alumni</span>
+        <strong>Global mentor week</strong>
+        <p>Founders, researchers, and civic operators return for a seven-day advising sprint.</p>
+      </article>
+      <article>
+        <span>Campus</span>
+        <strong>Residency commons</strong>
+        <p>Study lounges, fabrication bays, and archive spaces stay active long after class hours.</p>
+      </article>
+    </div>
+  </div>
+</section>

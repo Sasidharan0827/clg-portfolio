@@ -1,0 +1,75 @@
+<section class="portal-subhero portal-subhero-light">
+  <div class="container-xxl">
+    <p class="portal-kicker">Admissions</p>
+    <h1>The path to admission.</h1>
+    <p class="portal-body-copy">
+      The admissions route now uses coded checklists, process timelines, and forms instead of a static mockup.
+    </p>
+  </div>
+</section>
+
+<section class="portal-section portal-section-surface">
+  <div class="container-xxl">
+    <div class="row g-5">
+      <div class="col-lg-5" data-aos="fade-up">
+        <div class="portal-admissions-summary">
+          <div class="portal-admissions-summary__hero">
+            <span>Application Window</span>
+            <strong>August 12 to January 18</strong>
+            <p>Portfolio-first review, scholarship consideration, and faculty conversation built into one flow.</p>
+          </div>
+          <div class="portal-admissions-summary__checklist">
+            <article>
+              <strong>01</strong>
+              <span>Academic transcript and intent statement</span>
+            </article>
+            <article>
+              <strong>02</strong>
+              <span>Project portfolio or writing sample</span>
+            </article>
+            <article>
+              <strong>03</strong>
+              <span>Faculty interview for shortlisted candidates</span>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="portal-timeline">
+          <article class="portal-timeline-item" *ngFor="let item of timeline" data-aos="fade-up">
+            <div class="portal-timeline-item__step">{{ item.step }}</div>
+            <div class="portal-timeline-item__content">
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.description }}</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="portal-form-card mt-4" data-aos="fade-up">
+          <h3 class="portal-form-card__title">Request a counselor call</h3>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Full Name</label>
+              <input class="form-control" placeholder="Johnathan Doe" type="text" />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Academic Level</label>
+              <select class="form-select">
+                <option>Undergraduate</option>
+                <option>Graduate Research</option>
+                <option>Professional Fellow</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Inquiry</label>
+              <textarea class="form-control" placeholder="Describe your interests, intended program, or questions." rows="4"></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn portal-btn portal-btn-primary w-100" type="button">Submit Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

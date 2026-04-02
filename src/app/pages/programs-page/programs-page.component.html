@@ -1,0 +1,63 @@
+<section class="portal-subhero portal-subhero-light">
+  <div class="container-xxl">
+    <p class="portal-kicker">Academic Programs</p>
+    <h1>Architecting the future of intellect.</h1>
+    <p class="portal-body-copy">
+      Degree pathways are presented as coded cards, focus areas, and outcomes instead of stitched artboards.
+    </p>
+  </div>
+</section>
+
+<section class="portal-section portal-section-muted">
+  <div class="container-xxl">
+    <div class="portal-programs-intro" data-aos="fade-up">
+      <article class="portal-mini-stat">
+        <strong>18</strong>
+        <span>Schools and institutes</span>
+      </article>
+      <article class="portal-mini-stat">
+        <strong>85</strong>
+        <span>Interdisciplinary pathways</span>
+      </article>
+      <article class="portal-mini-stat">
+        <strong>4:1</strong>
+        <span>Student to faculty ratio</span>
+      </article>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-4" *ngFor="let program of programs; index as i" [attr.data-aos-delay]="i * 80" data-aos="fade-up">
+        <article class="portal-program-card h-100">
+          <div class="portal-program-card__visual" [ngClass]="'portal-program-card__visual--' + program.tone">
+            <span>{{ program.category }}</span>
+            <strong>{{ program.meta }}</strong>
+          </div>
+          <div class="portal-program-card__body">
+            <span class="portal-chip">{{ program.category }}</span>
+            <h3>{{ program.title }}</h3>
+            <p>{{ program.description }}</p>
+            <ul class="portal-bullet-list">
+              <li *ngFor="let highlight of program.highlights">{{ highlight }}</li>
+            </ul>
+            <div class="portal-program-card__meta">{{ program.meta }}</div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="portal-curriculum-board" data-aos="fade-up">
+      <div>
+        <span>Learning model</span>
+        <strong>Studios + labs + seminars</strong>
+      </div>
+      <div>
+        <span>Career outcomes</span>
+        <strong>Research, startups, policy, design leadership</strong>
+      </div>
+      <div>
+        <span>Academic rhythm</span>
+        <strong>Build weeks, critiques, public reviews</strong>
+      </div>
+    </div>
+  </div>
+</section>
